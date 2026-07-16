@@ -55,4 +55,5 @@ Interested in:
 - Machine Learning
 - Artificial Intelligence
 - Computer Vision
-Thank you for visiting this repository.
+  
+Thank you for visiting this repository
