@@ -1,7 +1,7 @@
 Banana Image Classification using Convolutional Neural Network (CNN)
 Deep Learning Project | TensorFlow | Google Colab | Image Classification
 
-This project focuses on classifying banana images using a Convolutional Neural Network (CNN). The model was developed in Google Colab with TensorFlow and Keras to learn image features and predict banana classes automatically.The project demonstrates the implementation of deep learning techniques for image classification, including data preprocessing, model training, evaluation, and prediction.
+This project focuses on classifying banana images using a Convolutional Neural Network (CNN). The model was developed in Google Colab with TensorFlow and Keras to learn image features and predict banana classes automatically.The project demonstrates the implementation of deep learning techniques for image classification, including data preprocessing, model training, evaluation, and prediction
 
  Objectives
 - Build a CNN model for banana image classification.
@@ -16,11 +16,6 @@ Technologies Used
 - NumPy
 - Matplotlib
 - Google Colab
-
-Repository Structure
-Banana_Image_Classification_CNN
-│── Banana_CNN.ipynb
-│── README.md
 
 Workflow
 1. Load Dataset
