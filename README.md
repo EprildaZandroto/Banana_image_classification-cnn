@@ -41,14 +41,12 @@ Skills Demonstrated
 - Model Evaluation
 
 Author
-Eprilda Nonifili Zandroto
+EprildaZandroto
 Informatics Engineering Student  
-ARS University
 
 Interested in:
 - Data Analytics
 - Machine Learning
 - Artificial Intelligence
 - Computer Vision
-  
-Thank you for visiting this repository
+
