@@ -7,7 +7,7 @@ This project focuses on classifying banana images using a Convolutional Neural N
 - Build a CNN model for banana image classification.
 - Apply image preprocessing techniques.
 - Train and evaluate the CNN model.
-- Analyze model performance using accuracy and loss.
+- Analyze model performance using accuracy and loss
   
 Technologies Used
 - Python
@@ -40,13 +40,5 @@ Skills Demonstrated
 - Python Programming
 - Model Evaluation
 
-Author
-EprildaZandroto
-Informatics Engineering Student  
 
-Interested in:
-- Data Analytics
-- Machine Learning
-- Artificial Intelligence
-- Computer Vision
 
